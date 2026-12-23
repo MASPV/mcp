@@ -1,0 +1,3 @@
+[submodule "vln"]
+	path = vln
+	url = https://github.com/MASPV/MCP-VLN.git
